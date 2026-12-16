@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232844-6C57-CoprimeSquaresWithBinaryDigitsAreFiniteInEachBase",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "bb52693b1ba448b961b46fa4dbf09cd89b3947d9d8c3f4e93ca13c95ae15cbb2",
+      "source": {
+        "revision": "c70a1f6fc7febe13d7b1fc455066c9c92285a505",
+        "path": "README.md",
+        "sha256": "0c88ae138c856a0fdd5c8db92bf9a1077531db8d5432ef61542257d09e404460",
+        "authors": [
+          "Kurt Mahler"
+        ],
+        "locator": "Printed page 106, Final remark dated 28 January 1988, clauses (a) and (b) and the last paragraph on bases at least five.",
+        "prior_credit": "Mahler asked whether there are infinitely many coprime squares with the stated digits, treated the bases two through four, and recorded the square four hundred in base seven. Erdős recalled Mahler’s finiteness conjecture for bases greater than four."
+      },
+      "reading": {
+        "en": {
+          "statement": "Fix an integer base $g\\ge 5$. Let $A_g$ be the set of finite sums of distinct nonnegative powers of $g$.\n$$\nA_g=\\Bigl\\{\\sum_{n\\in S}g^n\\ \\Bigm|\\ S\\subseteq\\mathbb{Z}_{\\ge 0},\\ S\\text{ finite}\\Bigr\\}.\n$$\n\nFor each such base, are there only finitely many positive squares $a\\in A_g$ with $\\gcd(a,g)=1$?",
+          "title": "Mahler’s finiteness question for coprime squares with only zero and one as digits",
+          "value": "The coprimality condition keeps the units digit nonzero and excludes families obtained by appending zeros to a fixed square. The statement formulates the finiteness question separately in each base."
+        },
+        "zh": {
+          "statement": "固定整数底数 $g\\ge 5$。令 $A_g$ 为 $g$ 的不同非负整数次幂所组成的所有有限和的取值集合。\n$$\nA_g=\\Bigl\\{\\sum_{n\\in S}g^n\\ \\Bigm|\\ S\\subseteq\\mathbb{Z}_{\\ge 0},\\ S\\text{ 有限}\\Bigr\\}.\n$$\n\n对每个这样的底数，$A_g$ 中满足 $\\gcd(a,g)=1$ 的正平方数 $a$ 是否只有有限多个？",
+          "title": "Mahler 关于进制数字仅含零和一的互素平方数的有限性问题",
+          "value": "互素条件使个位数字非零，排除了对同一个平方数反复在末尾添零得到的数列。题目对每个底数分别询问有限性。"
+        }
+      }
+    }
+  }
 }
